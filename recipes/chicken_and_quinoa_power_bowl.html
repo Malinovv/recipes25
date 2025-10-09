@@ -1,28 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chicken & Quinoa Power Bowl</title>
-    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
-    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chicken & Quinoa Power Bowl</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body class="bg-base-300 flex items-center justify-center min-h-screen">
-    <div class="card bg-base-100 w-96 shadow-sm">
-  <figure>
-    <img
-      src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
-      alt="Shoes" />
-  </figure>
-  <div class="card-body">
-    <h2 class="card-title">Card Title</h2>
-    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
-    <div class="card-actions justify-end">
-      <button class="btn btn-primary"><a href="../index.html">Home</a></button>
+<body class="bg-base-300 min-h-screen flex items-center justify-center py-12">
+  <div class="max-w-3xl w-full px-4">
+    <div class="card bg-base-100 shadow-lg">
+      <figure class="h-52 overflow-hidden">
+        <img
+          src="https://jennifermeyering.com/wp-content/uploads/2017/01/chicken-quinoa-burrito-bowl-1.jpg"
+          alt="Chicken & Quinoa Power Bowl"
+          class="w-full h-full object-cover"
+        />
+      </figure>
+
+      <div class="card-body">
+        <div class="mb-2 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <h1 class="text-2xl sm:text-3xl font-bold">Chicken & Quinoa Power Bowl</h1>
+          <div class="flex gap-2 items-center">
+            <span class="badge badge-primary">Protein: ~45g</span>
+            <span class="badge badge-outline">Calories: ~550</span>
+          </div>
+        </div>
+
+        <h3 class="font-semibold mt-2">Ingredients</h3>
+        <ul class="list-disc list-inside mt-2 mb-4 text-sm space-y-1">
+          <li>150g chicken breast</li>
+          <li>½ cup quinoa (uncooked)</li>
+          <li>½ avocado, sliced</li>
+          <li>1 cup spinach or kale</li>
+          <li>½ cup cherry tomatoes</li>
+          <li>1 tbsp olive oil</li>
+          <li>Lemon juice, salt, pepper (to taste)</li>
+        </ul>
+
+        <h3 class="font-semibold mt-2">Instructions</h3>
+        <ol class="list-decimal list-inside mt-2 mb-4 text-sm space-y-2">
+          <li>Cook quinoa using a 2:1 water-to-quinoa ratio. Fluff and let cool.</li>
+          <li>Season the chicken with salt, pepper and a little olive oil. Grill or pan-sear until cooked through; rest and slice.</li>
+          <li>Slice the avocado and halve the cherry tomatoes.</li>
+          <li>In a bowl combine quinoa, chicken, spinach (or kale), avocado and tomatoes.</li>
+          <li>Drizzle with lemon juice and a little olive oil. Adjust salt & pepper to taste. Toss gently and serve.</li>
+        </ol>
+
+        <div class="card-actions justify-between items-center">
+          <a href="../index.html" class="btn btn-soft btn-primary">← Back</a>
+          <div class="text-xs text-neutral">Serves: 1 • Prep: 10m • Cook: 15–20m</div>
+        </div>
+      </div>
     </div>
   </div>
-</div>
-    </div>
 </body>
 </html>
