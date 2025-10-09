@@ -3,15 +3,61 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Resipes</title>
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
 <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body>
-    <h1>Odin Recipes</h1>
-    <ul>
-        <li><a href="./recipes/lasagna.html">Lasagna</a></li>
-    </ul>
+<body class="bg-base-300 min-h-screen">
+    <header class="bg-base-200 text-black p-6 mb-6 shadow-lg rounded-lg glass"><h1 class="text-4xl font-bold text-center">Malinov Kitchen</h1></header>
+    <div class=" mx-auto px-4">
+        <h2 class="text-2xl font-semibold mb-4 text-center">Healthy Recipes</h2>
+        <div class="flex justify-center">
+            <p class="max-w-3xl mb-8 text-center">
+                Explore a variety of healthy recipes that are both delicious and nutritious. From vibrant salads to hearty grain bowls, these recipes are designed to fuel your body and satisfy your taste buds.
+            </p>
+        </div>
+        <div class="grid gap-8 md:grid-cols-3 lg:grid-cols-3 justify-center">
+            <a href="./recipes/chicken_and_quinoa_power_bowl.html" class="block group">
+                <div class="card bg-base-100 w-80 shadow-sm mx-auto transition-transform duration-200 group-hover:scale-105 group-hover:shadow-xl">
+                    <figure class="flex justify-center">
+                        <img
+                            src="https://jennifermeyering.com/wp-content/uploads/2017/01/chicken-quinoa-burrito-bowl-1.jpg"
+                            alt="Chicken and Quinoa Power Bowl" class="object-cover rounded-t-lg max-h-48 w-full" />
+                    </figure>
+                    <div class="card-body">
+                        <h2 class="card-title">Chicken &amp; Quinoa Power Bowl</h2>
+                        <p>A nourishing bowl with chicken, quinoa, and fresh veggies for a healthy meal.</p>
+                    </div>
+                </div>
+            </a>
+            <a href="./recipes/egg_white_veggie_omelette.html" class="block group">
+                <div class="card bg-base-100 w-80 shadow-sm mx-auto transition-transform duration-200 group-hover:scale-105 group-hover:shadow-xl">
+                    <figure class="flex justify-center">
+                        <img
+                            src="https://www.eatthis.com/wp-content/uploads/sites/4/2022/10/egg-white-omelet.jpg"
+                            alt="Egg White Veggie Omelette" class="object-cover rounded-t-lg max-h-48 w-full" />
+                    </figure>
+                    <div class="card-body">
+                        <h2 class="card-title">Egg White Veggie Omelette</h2>
+                        <p>Fluffy egg whites packed with colorful veggies for a protein-rich breakfast.</p>
+                    </div>
+                </div>
+            </a>
+            <a href="./recipes/tuna_and_greek.html" class="block group">
+                <div class="card bg-base-100 w-80 shadow-sm mx-auto transition-transform duration-200 group-hover:scale-105 group-hover:shadow-xl">
+                    <figure class="flex justify-center">
+                        <img
+                            src="https://mallorythedietitian.com/wp-content/uploads/2024/06/tuna-wrap-melt-FI.jpg"
+                            alt="Tuna &amp; Greek Yogurt Wrap" class="object-cover rounded-t-lg max-h-48 w-full" />
+                    </figure>
+                    <div class="card-body">
+                        <h2 class="card-title">Tuna &amp; Greek Yogurt Wrap</h2>
+                        <p>Light tuna salad with Greek yogurt, wrapped with fresh greens for a quick lunch.</p>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
 </body>
 </html>
